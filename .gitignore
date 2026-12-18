@@ -1,0 +1,24 @@
+node_modules/
+.env
+.env.production
+.env.local
+.env.docker
+# .env.test SÍ se versiona: solo apunta a una base local de testing, sin credenciales
+*.log
+
+# Logs generados por la app (la carpeta se conserva con .gitkeep)
+logs/*
+!logs/.gitkeep
+
+# Archivos subidos por los usuarios (nunca van al repo; la carpeta se conserva con .gitkeep)
+uploads/*
+!uploads/.gitkeep
+# Archivos que generan los tests
+uploads-test/
+
+# Cobertura de tests y archivos temporales
+coverage/
+.nyc_output/
+tmp/
+*.tmp
+.DS_Store
